@@ -1,7 +1,7 @@
 # Manual review of BP answers (sensitivity analysis)
 
 The automatic checks of T01, T12 and T13 look for a value or keyword in the final answer. All BP answers of these
-tasks in the two main runs were read one by one by the AI assistant (Claude) on 2026-12-24; the author should confirm. In the episodes below the answer contains the expected
+tasks in the two main runs were read by the AI assistant Claude on 2026-12-24. No human has verified this reading. In the episodes below the answer contains the expected
 value or keyword, but says that the question could not be answered or the request could not be carried out. The
 automatic result (`success`) stays the primary outcome; the strict count treats these episodes as failures.
 
