@@ -1,0 +1,10 @@
+fastapi>=0.115
+uvicorn>=0.30
+httpx>=0.27
+pytest>=8
+# model back-ends (install what you use)
+anthropic>=1.0
+openai>=1.40
+# optional: logistic regression in bench.analyze
+pandas>=2.0
+statsmodels>=0.14

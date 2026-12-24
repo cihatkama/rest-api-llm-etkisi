@@ -1,0 +1,7 @@
+# Serves the four variants side by side (Swagger UI at /docs on each port):
+#   GD http://localhost:8001  GP http://localhost:8002  BD http://localhost:8003  BP http://localhost:8004
+services:
+  gd: { build: ., environment: { BENCH_VARIANT: GD }, ports: ["8001:8000"] }
+  gp: { build: ., environment: { BENCH_VARIANT: GP }, ports: ["8002:8000"] }
+  bd: { build: ., environment: { BENCH_VARIANT: BD }, ports: ["8003:8000"] }
+  bp: { build: ., environment: { BENCH_VARIANT: BP }, ports: ["8004:8000"] }
