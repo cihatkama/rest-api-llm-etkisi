@@ -32,8 +32,8 @@ Two commercial models, 13 tasks × 4 variants × 5 repetitions = 260 episodes pe
 
 * Success dropped only when rule-violating design was combined with missing documentation (BP). On this task set,
   rich documentation fully closed the gap, and RESTful design needed no documentation.
-* In BP, Gemini probed by trial and error (6.97 tool calls per episode against 2.11 in GP) and sometimes changed
-  unrelated data. Claude mostly stopped early and asked for information.
+* In BP, Gemini probed by trial and error (6.97 tool calls per episode against 2.11 in GP) and in one episode
+  created an unrequested test customer and three orders. Claude mostly stopped early and asked for information.
 * **The evidence on success is limited.** With 13 tasks, the GP − BP difference is +53.8 points for Claude
   (exact p = 0.008, 0.19 after Holm correction) and +10.8 points for Gemini (p = 0.50). The increase in Gemini's
   tool calls and tokens stays significant after correction (p = 0.023).
